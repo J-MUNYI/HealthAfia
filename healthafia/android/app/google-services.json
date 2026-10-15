@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "442313507592",
+    "project_id": "healthafia",
+    "storage_bucket": "healthafia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442313507592:android:6e58afe8977fb396db62bd",
+        "android_client_info": {
+          "package_name": "com.example.healthafia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8hypIbLKGPykDDrR-wxRQFexD9eX3Imw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
