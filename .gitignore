@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+*.iml
+*.exe
+*.msi
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+*serviceAccount*.json
+*firebase-adminsdk*.json
